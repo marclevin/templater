@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Student Output
+student_output/
+
+# Database Files
+*.db
+*.sqlite3
+db.sqlite3
+
+# Logs
+*.log
+trading.log
+
+# JSON Data
+stokvel_data.json
+
+# Django
+*.pot
+local_settings.py
+media/
+staticfiles/
+
+# Environment Variables
+.env
+.env.local
+
+# OpenAI
+.openai_api_key
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+Thumbs.db
+desktop.ini

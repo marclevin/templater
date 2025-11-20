@@ -1,0 +1,23 @@
+graph TD
+    %% START_STUDENT_VARIATION
+    A[User Interface] --> B[Application Server]
+    B --> C[Database Layer]
+    B --> D[Cache Service]
+    C --> E[(Primary Database)]
+    D --> F[(Redis Cache)]
+    
+    subgraph "Frontend Tier"
+        A
+    end
+    
+    subgraph "Application Tier"
+        B
+    end
+    
+    subgraph "Data Tier"
+        C
+        D
+        E
+        F
+    end
+    %% END_STUDENT_VARIATION
